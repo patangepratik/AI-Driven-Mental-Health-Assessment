@@ -1,0 +1,16 @@
+id,name,specialization,phone,location,condition,available_days,rating
+1,Dr. Priya Sharma,Psychiatrist,+91-9876543210,Mumbai - Andheri West,Depression,Mon-Fri,4.8
+2,Dr. Rajesh Kumar,Clinical Psychologist,+91-9845123456,Delhi - Connaught Place,Anxiety,Mon-Sat,4.9
+3,Dr. Anita Desai,Therapist,+91-9823456789,Bangalore - Indiranagar,Stress,Tue-Sat,4.7
+4,Dr. Suresh Menon,Psychiatrist,+91-9898765432,Chennai - Anna Nagar,Depression,Mon-Thu,4.6
+5,Dr. Kavya Reddy,Clinical Psychologist,+91-9765432109,Hyderabad - Banjara Hills,Anxiety,Mon-Fri,4.8
+6,Dr. Vikram Singh,Counselor,+91-9654321098,Pune - Koregaon Park,Stress,Wed-Sun,4.5
+7,Dr. Meera Nair,Psychiatrist,+91-9543210987,Kochi - Ernakulam,Depression,Mon-Fri,4.9
+8,Dr. Arjun Patel,Therapist,+91-9432109876,Ahmedabad - Navrangpura,Anxiety,Tue-Sat,4.7
+9,Dr. Sunita Joshi,Clinical Psychologist,+91-9321098765,Jaipur - Malviya Nagar,Normal,Mon-Sat,4.6
+10,Dr. Rohit Agarwal,Psychiatrist,+91-9210987654,Kolkata - Salt Lake,Depression,Mon-Fri,4.8
+11,Dr. Divya Krishnan,Therapist,+91-9109876543,Chandigarh - Sector 17,Stress,Mon-Thu,4.7
+12,Dr. Anil Bhatt,Counselor,+91-9098765432,Lucknow - Hazratganj,Anxiety,Mon-Sat,4.5
+13,Dr. Shweta Malhotra,Psychiatrist,+91-8987654321,Nagpur - Civil Lines,Depression,Tue-Sat,4.8
+14,Dr. Kiran Rao,Clinical Psychologist,+91-8876543210,Bhopal - MP Nagar,Anxiety,Mon-Fri,4.6
+15,Dr. Manish Tiwari,Therapist,+91-8765432109,Surat - Adajan,Stress,Wed-Sun,4.7

@@ -1,0 +1,21 @@
+id,question,category,scale_0,scale_1,scale_2,scale_3
+1,Little interest or pleasure in doing things?,PHQ-9,Not at all,Several days,More than half the days,Nearly every day
+2,Feeling down depressed or hopeless?,PHQ-9,Not at all,Several days,More than half the days,Nearly every day
+3,Trouble falling or staying asleep or sleeping too much?,PHQ-9,Not at all,Several days,More than half the days,Nearly every day
+4,Feeling tired or having little energy?,PHQ-9,Not at all,Several days,More than half the days,Nearly every day
+5,Poor appetite or overeating?,PHQ-9,Not at all,Several days,More than half the days,Nearly every day
+6,Feeling bad about yourself or that you are a failure?,PHQ-9,Not at all,Several days,More than half the days,Nearly every day
+7,Trouble concentrating on things such as reading the newspaper or watching television?,PHQ-9,Not at all,Several days,More than half the days,Nearly every day
+8,Moving or speaking so slowly that other people could have noticed?,PHQ-9,Not at all,Several days,More than half the days,Nearly every day
+9,Thoughts that you would be better off dead or of hurting yourself?,PHQ-9,Not at all,Several days,More than half the days,Nearly every day
+10,Feeling nervous anxious or on edge?,GAD-7,Not at all,Several days,More than half the days,Nearly every day
+11,Not being able to stop or control worrying?,GAD-7,Not at all,Several days,More than half the days,Nearly every day
+12,Worrying too much about different things?,GAD-7,Not at all,Several days,More than half the days,Nearly every day
+13,Trouble relaxing?,GAD-7,Not at all,Several days,More than half the days,Nearly every day
+14,Being so restless that it is hard to sit still?,GAD-7,Not at all,Several days,More than half the days,Nearly every day
+15,Becoming easily annoyed or irritable?,GAD-7,Not at all,Several days,More than half the days,Nearly every day
+16,Feeling afraid as if something awful might happen?,GAD-7,Not at all,Several days,More than half the days,Nearly every day
+17,How often do you feel overwhelmed by daily tasks?,Mood,Never,Sometimes,Often,Always
+18,How well are you able to manage stress in your life?,Mood,Very well,Somewhat well,Not very well,Not at all
+19,How connected do you feel to people around you?,Mood,Very connected,Somewhat connected,Slightly disconnected,Very disconnected
+20,How satisfied are you with your overall mental wellbeing?,Mood,Very satisfied,Satisfied,Dissatisfied,Very dissatisfied

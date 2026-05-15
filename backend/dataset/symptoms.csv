@@ -1,0 +1,26 @@
+id,symptom,category,description
+1,sadness,mood,Persistent feeling of sadness or emptiness
+2,insomnia,sleep,Difficulty falling or staying asleep
+3,fatigue,energy,Persistent tiredness and lack of energy
+4,overthinking,cognitive,Excessive worrying or rumination
+5,panic_attacks,anxiety,Sudden intense episodes of fear or discomfort
+6,mood_swings,mood,Rapid changes in emotional state
+7,irritability,mood,Feeling easily annoyed or agitated
+8,hopelessness,mood,Persistent feeling that things will not improve
+9,concentration_issues,cognitive,Difficulty focusing or making decisions
+10,social_withdrawal,behavioral,Avoiding social activities and relationships
+11,appetite_changes,physical,Significant change in appetite or weight
+12,worthlessness,cognitive,Feeling of being worthless or excessive guilt
+13,loss_of_interest,behavioral,Loss of pleasure in activities once enjoyed
+14,restlessness,physical,Inability to sit still or relax
+15,palpitations,physical,Racing or pounding heartbeat
+16,sweating,physical,Excessive sweating unrelated to temperature
+17,trembling,physical,Shaking hands or body tremors
+18,shortness_of_breath,physical,Feeling of breathlessness without exertion
+19,dizziness,physical,Feeling faint or lightheaded
+20,muscle_tension,physical,Persistent muscle tightness or aches
+21,avoidance,behavioral,Avoiding places or situations due to fear
+22,nightmares,sleep,Disturbing dreams causing sleep disruption
+23,low_self_esteem,cognitive,Negative self-perception or self-doubt
+24,emotional_numbness,mood,Feeling detached from emotions
+25,suicidal_thoughts,critical,Thoughts of self-harm or suicide
