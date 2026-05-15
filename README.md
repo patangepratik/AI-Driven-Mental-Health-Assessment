@@ -1,16 +1,65 @@
-# React + Vite
+# 🧠 AI-Driven Mental Health Assessment & Support Platform
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A production-ready, AI-powered web application designed to predict and support mental health (Stress, Anxiety, Depression) using Machine Learning, Chatbots, and Voice interaction.
 
-Currently, two official plugins are available:
+## 🚀 Features
+- **ML Predictions:** Real-time assessment using Random Forest & Logistic Regression.
+- **AI Chatbot:** Intelligent support companion for emotional guidance.
+- **Voice Interaction:** Speech-to-Text and Text-to-Speech support.
+- **Mood Tracking:** Longitudinal trend analysis and future mood prediction (Digital Twin).
+- **Professional UI:** Dark-themed, responsive interface with Framer Motion animations.
+- **Secure Auth:** JWT-based authentication system.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🛠️ Tech Stack
+- **Frontend:** Next.js 14, React, Tailwind CSS, Framer Motion
+- **Backend:** Flask (Serverless on Vercel), Python, Scikit-learn
+- **Database:** MongoDB Atlas
+- **Deployment:** Vercel + GitHub
 
-## React Compiler
+## 📁 Project Structure
+```text
+├── app/              # Next.js App Router (Frontend Pages)
+├── components/       # Reusable React Components
+├── api/              # Vercel Serverless Functions (Python Entry)
+├── backend/          # Core Flask API Logic & Routes
+├── models/           # Pre-trained ML Models (.pkl)
+├── public/           # Static Assets
+├── styles/           # Global CSS & Design Tokens
+├── requirements.txt  # Python Dependencies
+├── package.json      # Node.js Dependencies & Scripts
+└── vercel.json       # Vercel Deployment Config
+```
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ⚙️ Setup & Deployment
 
-## Expanding the ESLint configuration
+### 1. MongoDB Atlas Setup
+1. Create a free cluster on [MongoDB Atlas](https://www.mongodb.com/cloud/atlas).
+2. Create a database named `mindguard`.
+3. Get your connection string and add it to `.env`.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### 2. Local Development
+1. **Clone the repo:**
+   ```bash
+   git clone <your-repo-url>
+   cd mental-health-assessment
+   ```
+2. **Install dependencies:**
+   ```bash
+   npm install
+   pip install -r requirements.txt
+   ```
+3. **Set environment variables:**
+   Copy `.env.example` to `.env` and fill in your keys.
+4. **Run the app:**
+   ```bash
+   npm run dev
+   ```
+
+### 3. Vercel Deployment
+1. Push your code to GitHub.
+2. Import the project into Vercel.
+3. Add the environment variables from your `.env` file in the Vercel dashboard.
+4. Click **Deploy**.
+
+## 📄 License
+MIT License. Created for Educational Purposes.
